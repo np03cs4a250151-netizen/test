@@ -1,0 +1,49 @@
+
+/* Question 2: Style h1 */
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    color: blue;
+}
+
+/* Question 3: Page background */
+body {
+    background-color: lightgray;
+}
+
+/* Question 4: Table styling */
+table {
+    background-color: white;
+    border: 1px solid black;
+    padding: 10px;
+    border-spacing: 10px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* Question 5: Form styling */
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Input styling */
+input, select {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+/* Button styling */
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
